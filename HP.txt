@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Harshil 💖</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #ff758c, #ff7eb3);
+      color: white;
+      margin-top: 100px;
+    }
+    h1 {
+      font-size: 32px;
+    }
+    button {
+      padding: 12px 25px;
+      font-size: 18px;
+      margin: 10px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    #yes {
+      background-color: #4CAF50;
+      color: white;
+    }
+    #no {
+      background-color: #ff3b3b;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 id="question">Harshil Pawar 💫<br>Will you be my Best Friend forever? 🥺💖</h1>
+
+  <button id="yes" onclick="yesClicked()">Yes 💕</button>
+  <button id="no" onclick="noClicked()">No 😢</button>
+
+  <script>
+    let messages = [
+      "Are you sure? 🥺",
+      "Think again 😭",
+      "Please Harshil 💔",
+      "I will give you chocolate 🍫",
+      "I will never fight with you 😭",
+      "Best friends forever please 🥺💖",
+      "Last chance 😭💔"
+    ];
+
+    let index = 0;
+
+    function noClicked() {
+      if (index < messages.length) {
+        document.getElementById("question").innerHTML = messages[index];
+        index++;
+      } else {
+        document.getElementById("question").innerHTML = "Okay fine... but I still choose you as my best friend 💖";
+      }
+    }
+
+    function yesClicked() {
+      document.body.innerHTML = "<h1>YAYYY 🥳💖<br>Harshil is my Best Friend Forever 😍</h1>";
+    }
+  </script>
+
+</body>
+</html>
